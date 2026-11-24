@@ -1,0 +1,6 @@
+{
+  "clientes": [
+    {"cedula":"1230","nombre":"enma","telefono":"54323","direccion":"yes","email":"yes"}
+  ],
+  "prestamos": []
+}
