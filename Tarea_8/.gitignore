@@ -1,0 +1,22 @@
+# Ejecutables y objetos
+*.exe
+*.o
+*.obj
+*.out
+biblioteca
+tests/test_core
+
+# Datos generados por la aplicación
+biblioteca.json
+biblioteca.json.tmp
+biblioteca.json.bak
+tests/tmp_*
+
+# Salidas de Code::Blocks
+bin/
+obj/
+*.depend
+*.layout
+
+# El proyecto de Code::Blocks sí se conserva
+!biblioteca.cbp

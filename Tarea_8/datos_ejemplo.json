@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "config": {
+    "dias_prestamo": 14
+  },
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "isbn": "978-0307474728",
+      "categoria": "Novela",
+      "anio": 1967,
+      "ejemplares": 3,
+      "activo": true
+    },
+    {
+      "id": 2,
+      "titulo": "El principito",
+      "autor": "Antoine de Saint-Exupéry",
+      "isbn": "978-0156012195",
+      "categoria": "Infantil",
+      "anio": 1943,
+      "ejemplares": 2,
+      "activo": true
+    },
+    {
+      "id": 3,
+      "titulo": "Don Quijote de la Mancha",
+      "autor": "Miguel de Cervantes",
+      "isbn": "978-8420412146",
+      "categoria": "Clásico",
+      "anio": 1605,
+      "ejemplares": 1,
+      "activo": true
+    },
+    {
+      "id": 4,
+      "titulo": "La casa de los espíritus",
+      "autor": "Isabel Allende",
+      "isbn": "978-1501117017",
+      "categoria": "Novela",
+      "anio": 1982,
+      "ejemplares": 1,
+      "activo": false
+    }
+  ],
+  "estudiantes": [
+    {
+      "id": 1,
+      "matricula": "2026-0001",
+      "nombre": "Ana",
+      "apellido": "Pérez",
+      "carrera": "Software",
+      "correo": "ana.perez@itla.edu.do",
+      "telefono": "809-555-0101",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "matricula": "2026-0002",
+      "nombre": "Luis",
+      "apellido": "Gómez",
+      "carrera": "Redes",
+      "correo": "luis.gomez@itla.edu.do",
+      "telefono": "809-555-0102",
+      "activo": true
+    },
+    {
+      "id": 3,
+      "matricula": "2026-0003",
+      "nombre": "Carla",
+      "apellido": "Núñez",
+      "carrera": "Multimedia",
+      "correo": "carla.nunez@itla.edu.do",
+      "telefono": "809-555-0103",
+      "activo": false
+    }
+  ],
+  "empleados": [
+    {
+      "id": 1,
+      "codigo": "EMP-001",
+      "nombre": "Marta",
+      "apellido": "Díaz",
+      "cargo": "Bibliotecaria",
+      "correo": "marta.diaz@itla.edu.do",
+      "telefono": "809-555-0201",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "codigo": "EMP-002",
+      "nombre": "Luis",
+      "apellido": "Gómez",
+      "cargo": "Auxiliar",
+      "correo": "luis.gomez@itla.edu.do",
+      "telefono": "809-555-0202",
+      "activo": false
+    }
+  ],
+  "prestamos": [
+    {
+      "id": 1,
+      "libro_id": 1,
+      "estudiante_id": 1,
+      "empleado_id": 1,
+      "fecha_prestamo": "2026-12-01",
+      "fecha_vencimiento": "2026-12-15",
+      "fecha_devolucion": null
+    },
+    {
+      "id": 2,
+      "libro_id": 2,
+      "estudiante_id": 2,
+      "empleado_id": 1,
+      "fecha_prestamo": "2026-11-01",
+      "fecha_vencimiento": "2026-11-15",
+      "fecha_devolucion": null
+    },
+    {
+      "id": 3,
+      "libro_id": 4,
+      "estudiante_id": 3,
+      "empleado_id": 2,
+      "fecha_prestamo": "2026-10-01",
+      "fecha_vencimiento": "2026-10-15",
+      "fecha_devolucion": "2026-10-14"
+    }
+  ]
+}
